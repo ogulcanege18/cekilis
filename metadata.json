@@ -1,0 +1,6 @@
+{
+  "name": "Yılbaşı Hediye Çekilişi 2026",
+  "description": "12 kişilik gizli yılbaşı hediye çekilişi ve kişisel eşleştirme portalı — hediye teslim tarihi 15 Aralık Salı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,101 @@
+{
+  "eventDate": "2026-12-15",
+  "participants": [
+    {
+      "id": "ogulcan-ege-toylak",
+      "fullName": "Oğulcan Ege Toylak",
+      "username": "ogulcan.toylak",
+      "passwordHash": "21f453b0a7f9f2fd83ea537c780911ce:7154a2a25b0133f810101cdd3aaa8e0329a91eeaef3a1b29e58625818f7ba87728d4177936c542cdfbe1ffcb93ecbd57578bf5f9727b644ce3a2f08e9cc3ae6e",
+      "assignedRecipientId": "ebru-karaluk",
+      "assignedRecipientName": "Ebru Karalük"
+    },
+    {
+      "id": "oguzhan-inan",
+      "fullName": "Oğuzhan İnan",
+      "username": "oguzhan.inan",
+      "passwordHash": "ae71362d4afd25f342ec98a20cfefadb:7ef1574ffe0ef1e5364f5db64bb9232413dfba433335d328320ec728b871862673c3e8375833206793710936d097df4205f165ca26c181373195ff3dc25ed200",
+      "assignedRecipientId": "yusuf-avci",
+      "assignedRecipientName": "Yusuf Avcı"
+    },
+    {
+      "id": "aylin-habib",
+      "fullName": "Aylin Habib",
+      "username": "aylin.habib",
+      "passwordHash": "6d1e472c1a58fc4dd5d2bec9276dc36e:43d80ed3542d1424c81a9bd3acf377f90fe396b9751ce9dc1d3b7b179b407537c21c5725408048c1ead8d1b7def9de64efe3249497ab21586ee29116195c4eeb",
+      "assignedRecipientId": "irem-karasu",
+      "assignedRecipientName": "İrem Karasu"
+    },
+    {
+      "id": "mehmet-eruyar",
+      "fullName": "Mehmet Eruyar",
+      "username": "mehmet.eruyar",
+      "passwordHash": "76511cd5af0710bc8b0ec119657368e8:a7473d244a70964d44313b86bcea6272b9c8dea9311b8692a7a95dadcdcc087e5b8e4143d3cb1ab6b84394bb83d89ec856e23dd6fbffc56f1a7e765b78bad46e",
+      "assignedRecipientId": "batuhan-an",
+      "assignedRecipientName": "Batuhan An"
+    },
+    {
+      "id": "ebru-karaluk",
+      "fullName": "Ebru Karalük",
+      "username": "ebru.karaluk",
+      "passwordHash": "df859c2914d97cc920ad978e5310814b:eb45e6aef5c38760e8ce987e05bb8d8f98d90d6df692a421fe816ed825626dfe3de3792a076d6591caa0682233477c5d73c4e2d78ea126be49eb3189584d1d34",
+      "assignedRecipientId": "oguzhan-inan",
+      "assignedRecipientName": "Oğuzhan İnan"
+    },
+    {
+      "id": "kubilay-cetin",
+      "fullName": "Kubilay Çetin",
+      "username": "kubilay.cetin",
+      "passwordHash": "26f6fa6a63fa9fdfc3083ab7823183e1:47732297beaafaddbc767da611c12253e578607dfc9ec3c6400d1747076afcd82667ba4591e7e50c2abc828242c36d7817cb51af295b1ff2212236ebaaafcef3",
+      "assignedRecipientId": "ogulcan-ege-toylak",
+      "assignedRecipientName": "Oğulcan Ege Toylak"
+    },
+    {
+      "id": "irem-karasu",
+      "fullName": "İrem Karasu",
+      "username": "irem.karasu",
+      "passwordHash": "d68009822139782fde12abd3de287c10:a18a8af8343f9178b6b91a2c538a8b08193c4a9b2d2133eddf9a17340f858350554a450c4afe67643d29b91b823a59eeae945c88ecd97a95fff0877a5cd47b38",
+      "assignedRecipientId": "mehmet-eruyar",
+      "assignedRecipientName": "Mehmet Eruyar"
+    },
+    {
+      "id": "melisa-goren",
+      "fullName": "Melisa Gören",
+      "username": "melisa.goren",
+      "passwordHash": "67d7895d6840d2bac1509edbc6f892d8:65c67a4c1d8539a5f9e07028f94227e807341a414540d6723d6dcca43615fb8de6da43671c8b30a9d05e7cc867ef7fee4d84a3971975a844fd062034dee121ad",
+      "assignedRecipientId": "aylin-habib",
+      "assignedRecipientName": "Aylin Habib"
+    },
+    {
+      "id": "mustafa-bugra-istif",
+      "fullName": "Mustafa Buğra İstif",
+      "username": "mustafa.istif",
+      "passwordHash": "1e6f11fbcb1b3be454429e3d32fc2619:ba8bc652f0da3df20d8ef4a64beb2660802276eaf5d81b97838f20047d687b4c95e37906d35013335e7cfdff0e971bfc2edfa7c5c35486bfc4f9e100ade75ce2",
+      "assignedRecipientId": "kubilay-cetin",
+      "assignedRecipientName": "Kubilay Çetin"
+    },
+    {
+      "id": "batuhan-an",
+      "fullName": "Batuhan An",
+      "username": "batuhan.an",
+      "passwordHash": "a88b3a6908393870945c7aca4fabaa0e:b94b1fdee789c6cd382eb80afa63f3ea8988417d844f0e7049f2ab9382f05efb471fde3c692ad87eb9e1d15d784fee393f2c2b5cf2a2e9f7ef3d5c29dfd713a1",
+      "assignedRecipientId": "ozlem-baltaci",
+      "assignedRecipientName": "Özlem Baltacı"
+    },
+    {
+      "id": "yusuf-avci",
+      "fullName": "Yusuf Avcı",
+      "username": "yusuf.avci",
+      "passwordHash": "39a60819486eca4a6f7bec228c4a26d8:86a3659b96f4eb42d6764a931ac53fc981ca5d969cf821257d61028e585464ae0619a2754643c64933ee6faa5c58537c3b4c6e8eace210f6e02eb2cfe3e05bd8",
+      "assignedRecipientId": "melisa-goren",
+      "assignedRecipientName": "Melisa Gören"
+    },
+    {
+      "id": "ozlem-baltaci",
+      "fullName": "Özlem Baltacı",
+      "username": "ozlem.baltaci",
+      "passwordHash": "dfcb8bf50315faf832c4f89ca6063f75:af972e296e4dff04afecad91e74619da724c8478138bbd14522be9f855f1e0191b7e92194bbe6d23d42bf0f8b1892b921752cf9bc1f420e2d0f1ff974b451601",
+      "assignedRecipientId": "mustafa-bugra-istif",
+      "assignedRecipientName": "Mustafa Buğra İstif"
+    }
+  ]
+}
